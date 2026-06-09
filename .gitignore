@@ -1,0 +1,48 @@
+# ───────────────────────── Entornos virtuales ──────────────────────────────
+.venv/
+.venvsource/
+venv/
+env/
+ENV/
+**/.venv/
+
+# ───────────────────────────── Python ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# ─────────────────────── Credenciales y entorno ────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*credentials*.json
+
+# ───────────────────────── Azure Functions ─────────────────────────────────
+azure/.venv/
+azure/.python_packages/
+azure/local.settings.json
+azure/bin/
+azure/obj/
+
+# ─────────────────────────── MLflow / Azure ML ─────────────────────────────
+mlruns/
+.azureml/
+azureml-logs/
+*.log
+
+# ───────────── Literatura: PDFs académicos con derechos de autor ────────────
+notebooks/literatura/*.pdf
+
+
+# ──────────────────── Artefactos pesados y temporales ───────────────────────
+models/*.pkl
+models/*.joblib
+_littxt/
+_edit_nb*.py
+notebooks/_*.ipynb
+

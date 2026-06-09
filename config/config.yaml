@@ -1,0 +1,69 @@
+# Configuracion central del proyecto. Cambiar la estrategia de modelo aqui
+# alternar entre un modelo clasico y uno de machine learning.
+
+random_seed: 77
+
+paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  models: "models"
+  figures: "reports/figures"
+
+forecast:
+  horizon_months: 3        # horizonte de proyeccion en meses
+  horizon_days: 22         # horizonte diario en dias habiles (~1 mes); el largo plazo lo cubre el mensual
+  frequency: "MS"          # remuestreo mensual (inicio de mes)
+  confidence_level: 0.90   # nivel para los intervalos
+
+model:
+  # Estrategia elegida por una busqueda exhaustiva con backtest de origen movil
+  # (ver notebooks/02_seleccion_modelo_pronostico.ipynb). Se midio no solo el
+  # MAPE sino metricas de pronostico probabilistico: MASE (error escalado contra
+  # el paseo aleatorio), Winkler/Interval Score y CRPS, ademas de la planitud del
+  # pronostico, sobre ~320 origenes por serie (varios min_train). Tambien se
+  # afinaron 60 configuraciones de LightGBM y XGBoost por materia; ningun ML
+  # supero de forma robusta al clasico ni en punto ni en intervalo.
+  #
+  # La prueba de la traza de Johansen sobre el sistema en logaritmo rechaza la
+  # ausencia de cointegracion en todos los niveles (rango>=2 al 95%, tanto en
+  # frecuencia mensual como diaria). En un sistema cointegrado, el modelo
+  # coherente es el VECM (modelo de correccion de error vectorial): las tres
+  # series se proyectan como UN solo bloque, preservando la consistencia
+  # matematica de la covarianza conjunta que luego se propaga por Monte Carlo a
+  # los equipos. Por eso ambas granularidades usan VECM unificado, no una mezcla
+  # de familias por serie.
+  #
+  # El termino de correccion de error introduce curvatura estructural en lugar de
+  # la linea plana del paseo aleatorio. Sus efectos por horizonte:
+  #
+  #  - Mensual (planeacion presupuestal a 3 meses): el ajuste es suave, lo que da
+  #    la estabilidad razonable para X e Y, mientras rescata a Z de la planitud
+  #    del VAR (planitud 0.007->0.023) mejorando a la vez su punto (MASE
+  #    2.05->1.80, -12%), su intervalo (CRPS 102->92, Winkler 845->808) y su
+  #    reduccion frente a la SMA3 (18.9%->27.7%).
+  #
+  #  - Diario (dinamica de corto plazo para las graficas): a frecuencia diaria
+  #    las diferencias son casi ruido blanco y el VAR colapsa en una recta
+  #    (planitud ~0.003); el VECM, anclado al equilibrio de largo plazo,
+  #    multiplica la curvatura por 7-8 (planitud ~0.014-0.022).
+  #
+  # Los coeficientes de ajuste estimados son coherentes con la estructura: Y es
+  # debilmente exogena (velocidad de ajuste mas baja, el ancla del sistema),
+  # mientras X y Z revierten hacia el equilibrio que Y fija. Una busqueda previa
+  # afino ademas 60 configuraciones de LightGBM y XGBoost por materia; ningun ML
+  # supero de forma robusta al clasico. Alternativas en la fabrica: sarima, ets,
+  # lightgbm, xgboost, var, vecm.
+  strategy: "vecm"           # mensual: sistema VECM unificado (las tres juntas)
+  params: {}
+  per_material: {}           # sin mezcla de familias: todo el bloque es VECM
+  daily_strategy: "vecm"     # diario: el mismo sistema VECM, a frecuencia diaria
+  daily_params: {}
+
+agent:
+  # Proveedor del agente principal. "groq" lee la clave GROQ_API del .env y es
+  # gratuito sin depósito mínimo. Alternativas: "openai" (con OPENAI_BASE_URL
+  # para OpenRouter/Cerebras/etc.) o "google". La búsqueda de mercado usa Gemini
+  # por separado (GOOGLE_API), sin importar este proveedor.
+  llm_provider: "groq"
+  model_name: "llama-3.3-70b-versatile"
+  max_retries: 4

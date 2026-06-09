@@ -1,0 +1,143 @@
+{
+  "Price_X": [
+    {
+      "min_train": 78,
+      "origenes": 86,
+      "arima_mape": 11.344,
+      "arima_cov": 0.906,
+      "var_mape": 10.786,
+      "var_cov": 0.902,
+      "ganador": "VAR"
+    },
+    {
+      "min_train": 84,
+      "origenes": 80,
+      "arima_mape": 11.557,
+      "arima_cov": 0.911,
+      "var_mape": 11.09,
+      "var_cov": 0.899,
+      "ganador": "VAR"
+    },
+    {
+      "min_train": 90,
+      "origenes": 74,
+      "arima_mape": 12.023,
+      "arima_cov": 0.904,
+      "var_mape": 11.488,
+      "var_cov": 0.89,
+      "ganador": "VAR"
+    },
+    {
+      "min_train": 96,
+      "origenes": 68,
+      "arima_mape": 12.319,
+      "arima_cov": 0.896,
+      "var_mape": 11.853,
+      "var_cov": 0.881,
+      "ganador": "VAR"
+    },
+    {
+      "min_train": 108,
+      "origenes": 56,
+      "arima_mape": 12.949,
+      "arima_cov": 0.903,
+      "var_mape": 12.449,
+      "var_cov": 0.885,
+      "ganador": "VAR"
+    }
+  ],
+  "Price_Y": [
+    {
+      "min_train": 78,
+      "origenes": 86,
+      "arima_mape": 7.597,
+      "arima_cov": 0.867,
+      "var_mape": 7.779,
+      "var_cov": 0.808,
+      "ganador": "ARIMA"
+    },
+    {
+      "min_train": 84,
+      "origenes": 80,
+      "arima_mape": 7.414,
+      "arima_cov": 0.882,
+      "var_mape": 7.52,
+      "var_cov": 0.831,
+      "ganador": "ARIMA"
+    },
+    {
+      "min_train": 90,
+      "origenes": 74,
+      "arima_mape": 7.38,
+      "arima_cov": 0.877,
+      "var_mape": 7.447,
+      "var_cov": 0.831,
+      "ganador": "ARIMA"
+    },
+    {
+      "min_train": 96,
+      "origenes": 68,
+      "arima_mape": 7.438,
+      "arima_cov": 0.881,
+      "var_mape": 7.518,
+      "var_cov": 0.831,
+      "ganador": "ARIMA"
+    },
+    {
+      "min_train": 108,
+      "origenes": 56,
+      "arima_mape": 8.192,
+      "arima_cov": 0.855,
+      "var_mape": 8.147,
+      "var_cov": 0.806,
+      "ganador": "VAR"
+    }
+  ],
+  "Price_Z": [
+    {
+      "min_train": 78,
+      "origenes": 86,
+      "arima_mape": 5.82,
+      "arima_cov": 0.851,
+      "var_mape": 6.11,
+      "var_cov": 0.839,
+      "ganador": "ARIMA"
+    },
+    {
+      "min_train": 84,
+      "origenes": 80,
+      "arima_mape": 5.985,
+      "arima_cov": 0.84,
+      "var_mape": 6.232,
+      "var_cov": 0.831,
+      "ganador": "ARIMA"
+    },
+    {
+      "min_train": 90,
+      "origenes": 74,
+      "arima_mape": 6.204,
+      "arima_cov": 0.826,
+      "var_mape": 6.424,
+      "var_cov": 0.817,
+      "ganador": "ARIMA"
+    },
+    {
+      "min_train": 96,
+      "origenes": 68,
+      "arima_mape": 6.385,
+      "arima_cov": 0.811,
+      "var_mape": 6.627,
+      "var_cov": 0.806,
+      "ganador": "ARIMA"
+    },
+    {
+      "min_train": 108,
+      "origenes": 56,
+      "arima_mape": 6.729,
+      "arima_cov": 0.788,
+      "var_mape": 6.998,
+      "var_cov": 0.77,
+      "ganador": "ARIMA"
+    }
+  ]
+}

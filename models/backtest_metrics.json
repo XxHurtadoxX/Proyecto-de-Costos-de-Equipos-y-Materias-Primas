@@ -1,0 +1,59 @@
+{
+  "Price_X": {
+    "model": {
+      "MAE": 7.2505,
+      "RMSE": 8.0434,
+      "MAPE": 12.0924,
+      "MASE": 1.7242,
+      "Coverage": 0.8676,
+      "Winkler": 50.8384,
+      "CRPS": 5.4445,
+      "Flatness": 0.048
+    },
+    "sma3": {
+      "MAE": 8.734,
+      "RMSE": 9.4267,
+      "MAPE": 14.2557,
+      "MASE": 2.0669
+    },
+    "mape_reduction_pct": 15.17
+  },
+  "Price_Y": {
+    "model": {
+      "MAE": 49.0559,
+      "RMSE": 54.7201,
+      "MAPE": 7.7559,
+      "MASE": 2.2493,
+      "Coverage": 0.8578,
+      "Winkler": 279.6775,
+      "CRPS": 35.2081,
+      "Flatness": 0.0292
+    },
+    "sma3": {
+      "MAE": 60.8118,
+      "RMSE": 65.1337,
+      "MAPE": 9.7354,
+      "MASE": 2.7805
+    },
+    "mape_reduction_pct": 20.33
+  },
+  "Price_Z": {
+    "model": {
+      "MAE": 134.3731,
+      "RMSE": 148.6974,
+      "MAPE": 5.8477,
+      "MASE": 1.9375,
+      "Coverage": 0.8137,
+      "Winkler": 875.8646,
+      "CRPS": 99.3556,
+      "Flatness": 0.0231
+    },
+    "sma3": {
+      "MAE": 183.673,
+      "RMSE": 196.3205,
+      "MAPE": 8.0832,
+      "MASE": 2.6442
+    },
+    "mape_reduction_pct": 27.66
+  }
+}

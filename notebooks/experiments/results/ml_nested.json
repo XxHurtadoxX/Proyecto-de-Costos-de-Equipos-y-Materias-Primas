@@ -1,0 +1,323 @@
+{
+  "Price_X": {
+    "tabla": {
+      "VECM (produccion)": {
+        "MAPE": 14.116,
+        "MASE": 1.926,
+        "CRPS": 6.266,
+        "Winkler": 61.163,
+        "Cobertura90": 0.86,
+        "Planitud": 0.0612,
+        "origenes": 44
+      },
+      "ARIMA-log": {
+        "MAPE": 14.48,
+        "MASE": 2.0648,
+        "CRPS": 6.434,
+        "Winkler": 56.205,
+        "Cobertura90": 0.876,
+        "Planitud": 0.0211,
+        "origenes": 44
+      },
+      "LGB-uni": {
+        "MAPE": 14.794,
+        "MASE": 2.1268,
+        "CRPS": 6.731,
+        "Winkler": 65.812,
+        "Cobertura90": 0.806,
+        "Planitud": 0.0313,
+        "origenes": 44,
+        "MAPE_tuning": 9.073,
+        "best_params": {
+          "num_leaves": 31,
+          "max_depth": 2,
+          "learning_rate": 0.01,
+          "n_estimators": 150,
+          "min_child_samples": 20,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.0,
+          "reg_lambda": 0.1
+        }
+      },
+      "LGB-MV": {
+        "MAPE": 14.135,
+        "MASE": 2.0031,
+        "CRPS": 6.585,
+        "Winkler": 68.451,
+        "Cobertura90": 0.822,
+        "Planitud": 0.0247,
+        "origenes": 44,
+        "MAPE_tuning": 8.97,
+        "best_params": {
+          "num_leaves": 63,
+          "max_depth": 4,
+          "learning_rate": 0.01,
+          "n_estimators": 150,
+          "min_child_samples": 20,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_alpha": 0.5,
+          "reg_lambda": 0.0
+        }
+      },
+      "XGB-uni": {
+        "MAPE": 15.262,
+        "MASE": 2.187,
+        "CRPS": 6.927,
+        "Winkler": 68.358,
+        "Cobertura90": 0.798,
+        "Planitud": 0.0434,
+        "origenes": 44,
+        "MAPE_tuning": 8.943,
+        "best_params": {
+          "max_depth": 2,
+          "learning_rate": 0.1,
+          "n_estimators": 150,
+          "min_child_weight": 3,
+          "subsample": 0.8,
+          "colsample_bytree": 0.9,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "gamma": 0.1
+        }
+      },
+      "XGB-MV": {
+        "MAPE": 14.281,
+        "MASE": 2.0072,
+        "CRPS": 6.678,
+        "Winkler": 69.163,
+        "Cobertura90": 0.791,
+        "Planitud": 0.0255,
+        "origenes": 44,
+        "MAPE_tuning": 8.854,
+        "best_params": {
+          "max_depth": 2,
+          "learning_rate": 0.01,
+          "n_estimators": 150,
+          "min_child_weight": 3,
+          "subsample": 0.7,
+          "colsample_bytree": 0.7,
+          "reg_alpha": 0.0,
+          "reg_lambda": 0.0,
+          "gamma": 0.1
+        }
+      }
+    },
+    "ganador_test": "VECM (produccion)"
+  },
+  "Price_Y": {
+    "tabla": {
+      "VECM (produccion)": {
+        "MAPE": 9.542,
+        "MASE": 2.8791,
+        "CRPS": 44.766,
+        "Winkler": 356.42,
+        "Cobertura90": 0.775,
+        "Planitud": 0.0363,
+        "origenes": 44
+      },
+      "ARIMA-log": {
+        "MAPE": 9.005,
+        "MASE": 2.7174,
+        "CRPS": 42.443,
+        "Winkler": 309.545,
+        "Cobertura90": 0.822,
+        "Planitud": 0.0026,
+        "origenes": 44
+      },
+      "LGB-uni": {
+        "MAPE": 9.661,
+        "MASE": 2.8993,
+        "CRPS": 46.75,
+        "Winkler": 472.889,
+        "Cobertura90": 0.705,
+        "Planitud": 0.0261,
+        "origenes": 44,
+        "MAPE_tuning": 7.477,
+        "best_params": {
+          "num_leaves": 31,
+          "max_depth": 2,
+          "learning_rate": 0.01,
+          "n_estimators": 150,
+          "min_child_samples": 20,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.0,
+          "reg_lambda": 0.1
+        }
+      },
+      "LGB-MV": {
+        "MAPE": 9.868,
+        "MASE": 2.9434,
+        "CRPS": 47.667,
+        "Winkler": 489.595,
+        "Cobertura90": 0.674,
+        "Planitud": 0.0259,
+        "origenes": 44,
+        "MAPE_tuning": 7.623,
+        "best_params": {
+          "num_leaves": 31,
+          "max_depth": 2,
+          "learning_rate": 0.05,
+          "n_estimators": 1000,
+          "min_child_samples": 5,
+          "subsample": 0.7,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 1.0,
+          "reg_lambda": 0.0
+        }
+      },
+      "XGB-uni": {
+        "MAPE": 9.933,
+        "MASE": 2.9708,
+        "CRPS": 48.668,
+        "Winkler": 503.718,
+        "Cobertura90": 0.698,
+        "Planitud": 0.03,
+        "origenes": 44,
+        "MAPE_tuning": 7.736,
+        "best_params": {
+          "max_depth": 3,
+          "learning_rate": 0.02,
+          "n_estimators": 300,
+          "min_child_weight": 3,
+          "subsample": 0.9,
+          "colsample_bytree": 0.8,
+          "reg_alpha": 1.0,
+          "reg_lambda": 2.0,
+          "gamma": 0.0
+        }
+      },
+      "XGB-MV": {
+        "MAPE": 9.965,
+        "MASE": 2.9766,
+        "CRPS": 48.484,
+        "Winkler": 505.575,
+        "Cobertura90": 0.667,
+        "Planitud": 0.0261,
+        "origenes": 44,
+        "MAPE_tuning": 7.613,
+        "best_params": {
+          "max_depth": 3,
+          "learning_rate": 0.02,
+          "n_estimators": 1000,
+          "min_child_weight": 1,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7,
+          "reg_alpha": 1.0,
+          "reg_lambda": 0.5,
+          "gamma": 0.0
+        }
+      }
+    },
+    "ganador_test": "VECM (produccion)"
+  },
+  "Price_Z": {
+    "tabla": {
+      "VECM (produccion)": {
+        "MAPE": 6.953,
+        "MASE": 2.4001,
+        "CRPS": 125.691,
+        "Winkler": 1180.532,
+        "Cobertura90": 0.721,
+        "Planitud": 0.0301,
+        "origenes": 44
+      },
+      "ARIMA-log": {
+        "MAPE": 7.928,
+        "MASE": 2.7052,
+        "CRPS": 134.734,
+        "Winkler": 1131.147,
+        "Cobertura90": 0.729,
+        "Planitud": 0.0,
+        "origenes": 44
+      },
+      "LGB-uni": {
+        "MAPE": 8.464,
+        "MASE": 2.8744,
+        "CRPS": 144.386,
+        "Winkler": 1446.493,
+        "Cobertura90": 0.713,
+        "Planitud": 0.0157,
+        "origenes": 44,
+        "MAPE_tuning": 3.666,
+        "best_params": {
+          "num_leaves": 31,
+          "max_depth": 2,
+          "learning_rate": 0.01,
+          "n_estimators": 150,
+          "min_child_samples": 20,
+          "subsample": 1.0,
+          "colsample_bytree": 1.0,
+          "reg_alpha": 0.0,
+          "reg_lambda": 0.1
+        }
+      },
+      "LGB-MV": {
+        "MAPE": 8.411,
+        "MASE": 2.8474,
+        "CRPS": 144.245,
+        "Winkler": 1454.732,
+        "Cobertura90": 0.69,
+        "Planitud": 0.0235,
+        "origenes": 44,
+        "MAPE_tuning": 3.727,
+        "best_params": {
+          "num_leaves": 7,
+          "max_depth": 2,
+          "learning_rate": 0.02,
+          "n_estimators": 300,
+          "min_child_samples": 20,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7,
+          "reg_alpha": 0.1,
+          "reg_lambda": 0.1
+        }
+      },
+      "XGB-uni": {
+        "MAPE": 8.39,
+        "MASE": 2.8592,
+        "CRPS": 144.879,
+        "Winkler": 1493.765,
+        "Cobertura90": 0.674,
+        "Planitud": 0.021,
+        "origenes": 44,
+        "MAPE_tuning": 3.643,
+        "best_params": {
+          "max_depth": 3,
+          "learning_rate": 0.01,
+          "n_estimators": 1000,
+          "min_child_weight": 3,
+          "subsample": 0.8,
+          "colsample_bytree": 0.7,
+          "reg_alpha": 0.5,
+          "reg_lambda": 0.5,
+          "gamma": 0.0
+        }
+      },
+      "XGB-MV": {
+        "MAPE": 8.29,
+        "MASE": 2.8096,
+        "CRPS": 142.431,
+        "Winkler": 1484.1,
+        "Cobertura90": 0.69,
+        "Planitud": 0.0169,
+        "origenes": 44,
+        "MAPE_tuning": 3.688,
+        "best_params": {
+          "max_depth": 2,
+          "learning_rate": 0.01,
+          "n_estimators": 300,
+          "min_child_weight": 10,
+          "subsample": 0.7,
+          "colsample_bytree": 0.7,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "gamma": 0.0
+        }
+      }
+    },
+    "ganador_test": "VECM (produccion)"
+  }
+}

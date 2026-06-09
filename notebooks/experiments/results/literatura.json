@@ -1,0 +1,104 @@
+{
+  "Price_X": {
+    "VAR (adoptado)": {
+      "MASE": 1.633,
+      "CRPS": 5.04,
+      "Winkler": 42.48,
+      "MAPE": 11.239,
+      "Cobertura90": 0.889,
+      "Planitud": 0.0234
+    },
+    "VAR+GARCH(1,1)": {
+      "MASE": 1.633,
+      "CRPS": 5.11,
+      "Winkler": 44.94,
+      "MAPE": 11.239,
+      "Cobertura90": 0.829,
+      "Planitud": 0.0234
+    },
+    "SSA (L=24,r=4)": {
+      "MASE": 2.657,
+      "CRPS": 8.63,
+      "Winkler": 93.74,
+      "MAPE": 18.047,
+      "Cobertura90": 0.55,
+      "Planitud": 0.052
+    },
+    "SSA (L=12,r=3)": {
+      "MASE": 2.241,
+      "CRPS": 7.39,
+      "Winkler": 85.81,
+      "MAPE": 15.92,
+      "Cobertura90": 0.547,
+      "Planitud": 0.0466
+    }
+  },
+  "Price_Y": {
+    "VAR (adoptado)": {
+      "MASE": 2.177,
+      "CRPS": 34.77,
+      "Winkler": 290.35,
+      "MAPE": 7.795,
+      "Cobertura90": 0.814,
+      "Planitud": 0.0212
+    },
+    "VAR+GARCH(1,1)": {
+      "MASE": 2.177,
+      "CRPS": 35.41,
+      "Winkler": 316.29,
+      "MAPE": 7.795,
+      "Cobertura90": 0.831,
+      "Planitud": 0.0212
+    },
+    "SSA (L=24,r=4)": {
+      "MASE": 3.403,
+      "CRPS": 57.05,
+      "Winkler": 638.92,
+      "MAPE": 11.911,
+      "Cobertura90": 0.452,
+      "Planitud": 0.0489
+    },
+    "SSA (L=12,r=3)": {
+      "MASE": 3.424,
+      "CRPS": 60.78,
+      "Winkler": 786.01,
+      "MAPE": 12.576,
+      "Cobertura90": 0.373,
+      "Planitud": 0.0401
+    }
+  },
+  "Price_Z": {
+    "VAR (adoptado)": {
+      "MASE": 2.053,
+      "CRPS": 102.22,
+      "Winkler": 844.67,
+      "MAPE": 6.293,
+      "Cobertura90": 0.826,
+      "Planitud": 0.0067
+    },
+    "VAR+GARCH(1,1)": {
+      "MASE": 2.053,
+      "CRPS": 99.91,
+      "Winkler": 768.19,
+      "MAPE": 6.293,
+      "Cobertura90": 0.821,
+      "Planitud": 0.0067
+    },
+    "SSA (L=24,r=4)": {
+      "MASE": 2.853,
+      "CRPS": 166.45,
+      "Winkler": 2204.4,
+      "MAPE": 9.179,
+      "Cobertura90": 0.508,
+      "Planitud": 0.0322
+    },
+    "SSA (L=12,r=3)": {
+      "MASE": 2.696,
+      "CRPS": 158.65,
+      "Winkler": 2179.69,
+      "MAPE": 8.498,
+      "Cobertura90": 0.461,
+      "Planitud": 0.0281
+    }
+  }
+}

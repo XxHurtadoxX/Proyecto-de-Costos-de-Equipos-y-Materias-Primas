@@ -1,0 +1,197 @@
+{
+  "Price_X": {
+    "ARIMA-log": {
+      "MAPE": 11.557,
+      "RMSE": 9.68,
+      "Cobertura90": 0.911,
+      "AnchoRel": 0.415,
+      "origenes": 80
+    },
+    "ETS": {
+      "MAPE": 11.92,
+      "RMSE": 9.95,
+      "Cobertura90": 0.886,
+      "AnchoRel": 0.421,
+      "origenes": 80
+    },
+    "Theta": {
+      "MAPE": 11.958,
+      "RMSE": 9.74,
+      "Cobertura90": 0.84,
+      "AnchoRel": 0.365,
+      "origenes": 80
+    },
+    "VAR": {
+      "MAPE": 11.09,
+      "RMSE": 9.51,
+      "Cobertura90": 0.899,
+      "AnchoRel": 0.422,
+      "origenes": 80
+    },
+    "LGB-uni+conf": {
+      "MAPE": 11.648,
+      "RMSE": 9.81,
+      "Cobertura90": 0.848,
+      "AnchoRel": 0.448,
+      "origenes": 80
+    },
+    "LGB-MV+conf": {
+      "MAPE": 11.272,
+      "RMSE": 9.73,
+      "Cobertura90": 0.831,
+      "AnchoRel": 0.459,
+      "origenes": 80
+    },
+    "XGB-uni+conf": {
+      "MAPE": 11.407,
+      "RMSE": 9.53,
+      "Cobertura90": 0.857,
+      "AnchoRel": 0.448,
+      "origenes": 80
+    },
+    "XGB-MV+conf": {
+      "MAPE": 11.329,
+      "RMSE": 9.68,
+      "Cobertura90": 0.844,
+      "AnchoRel": 0.452,
+      "origenes": 80
+    },
+    "LGB-MV quantil": {
+      "MAPE": 11.287,
+      "RMSE": 9.63,
+      "Cobertura90": 0.806,
+      "AnchoRel": 0.316,
+      "origenes": 80
+    }
+  },
+  "Price_Y": {
+    "ARIMA-log": {
+      "MAPE": 7.414,
+      "RMSE": 64.38,
+      "Cobertura90": 0.882,
+      "AnchoRel": 0.304,
+      "origenes": 80
+    },
+    "ETS": {
+      "MAPE": 8.334,
+      "RMSE": 72.05,
+      "Cobertura90": 0.776,
+      "AnchoRel": 0.251,
+      "origenes": 80
+    },
+    "Theta": {
+      "MAPE": 8.043,
+      "RMSE": 69.16,
+      "Cobertura90": 0.696,
+      "AnchoRel": 0.205,
+      "origenes": 80
+    },
+    "VAR": {
+      "MAPE": 7.52,
+      "RMSE": 67.84,
+      "Cobertura90": 0.831,
+      "AnchoRel": 0.284,
+      "origenes": 80
+    },
+    "LGB-uni+conf": {
+      "MAPE": 7.697,
+      "RMSE": 69.66,
+      "Cobertura90": 0.793,
+      "AnchoRel": 0.334,
+      "origenes": 80
+    },
+    "LGB-MV+conf": {
+      "MAPE": 7.812,
+      "RMSE": 70.57,
+      "Cobertura90": 0.835,
+      "AnchoRel": 0.347,
+      "origenes": 80
+    },
+    "XGB-uni+conf": {
+      "MAPE": 7.801,
+      "RMSE": 68.06,
+      "Cobertura90": 0.776,
+      "AnchoRel": 0.333,
+      "origenes": 80
+    },
+    "XGB-MV+conf": {
+      "MAPE": 7.765,
+      "RMSE": 69.67,
+      "Cobertura90": 0.781,
+      "AnchoRel": 0.328,
+      "origenes": 80
+    },
+    "LGB-MV quantil": {
+      "MAPE": 7.721,
+      "RMSE": 69.1,
+      "Cobertura90": 0.764,
+      "AnchoRel": 0.248,
+      "origenes": 80
+    }
+  },
+  "Price_Z": {
+    "ARIMA-log": {
+      "MAPE": 5.985,
+      "RMSE": 198.93,
+      "Cobertura90": 0.84,
+      "AnchoRel": 0.202,
+      "origenes": 80
+    },
+    "ETS": {
+      "MAPE": 6.213,
+      "RMSE": 215.26,
+      "Cobertura90": 0.793,
+      "AnchoRel": 0.191,
+      "origenes": 80
+    },
+    "Theta": {
+      "MAPE": 6.161,
+      "RMSE": 203.25,
+      "Cobertura90": 0.793,
+      "AnchoRel": 0.186,
+      "origenes": 80
+    },
+    "VAR": {
+      "MAPE": 6.232,
+      "RMSE": 207.04,
+      "Cobertura90": 0.831,
+      "AnchoRel": 0.201,
+      "origenes": 80
+    },
+    "LGB-uni+conf": {
+      "MAPE": 6.165,
+      "RMSE": 212.95,
+      "Cobertura90": 0.713,
+      "AnchoRel": 0.186,
+      "origenes": 80
+    },
+    "LGB-MV+conf": {
+      "MAPE": 6.193,
+      "RMSE": 211.62,
+      "Cobertura90": 0.696,
+      "AnchoRel": 0.191,
+      "origenes": 80
+    },
+    "XGB-uni+conf": {
+      "MAPE": 6.17,
+      "RMSE": 215.28,
+      "Cobertura90": 0.696,
+      "AnchoRel": 0.189,
+      "origenes": 80
+    },
+    "XGB-MV+conf": {
+      "MAPE": 6.18,
+      "RMSE": 209.88,
+      "Cobertura90": 0.688,
+      "AnchoRel": 0.186,
+      "origenes": 80
+    },
+    "LGB-MV quantil": {
+      "MAPE": 5.995,
+      "RMSE": 203.83,
+      "Cobertura90": 0.709,
+      "AnchoRel": 0.163,
+      "origenes": 80
+    }
+  }
+}

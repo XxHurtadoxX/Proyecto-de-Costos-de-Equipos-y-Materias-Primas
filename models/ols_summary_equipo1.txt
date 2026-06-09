@@ -1,0 +1,29 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          Price_Equipo1   R-squared:                       0.995
+Model:                            OLS   Adj. R-squared:                  0.995
+Method:                 Least Squares   F-statistic:                 2.213e+05
+Date:                Tue, 09 Jun 2026   Prob (F-statistic):               0.00
+Time:                        12:49:36   Log-Likelihood:                -12463.
+No. Observations:                3530   AIC:                         2.493e+04
+Df Residuals:                    3526   BIC:                         2.496e+04
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.0831      0.796     -0.104      0.917      -1.643       1.477
+Price_X        0.1987      0.006     31.052      0.000       0.186       0.211
+Price_Y        0.8003      0.002    419.073      0.000       0.797       0.804
+Price_Z     9.915e-07      0.001      0.001      0.999      -0.001       0.001
+==============================================================================
+Omnibus:                      319.762   Durbin-Watson:                   1.964
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               98.311
+Skew:                          -0.026   Prob(JB):                     4.49e-22
+Kurtosis:                       2.184   Cond. No.                     1.23e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.23e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

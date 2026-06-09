@@ -1,0 +1,189 @@
+{
+  "adf_levels": {
+    "Price_X": {
+      "statistic": -1.705193810449366,
+      "p_value": 0.4284384758660065,
+      "n_lags": 5,
+      "critical_values": {
+        "1%": -3.43220700049189,
+        "5%": -2.8623605177922244,
+        "10%": -2.5672067755691153
+      },
+      "is_stationary": false
+    },
+    "Price_Y": {
+      "statistic": -2.530108259280928,
+      "p_value": 0.10831944549020922,
+      "n_lags": 25,
+      "critical_values": {
+        "1%": -3.432217607589796,
+        "5%": -2.862365203080607,
+        "10%": -2.5672092698787816
+      },
+      "is_stationary": false
+    },
+    "Price_Z": {
+      "statistic": -2.2029091155017975,
+      "p_value": 0.2051913105544712,
+      "n_lags": 17,
+      "critical_values": {
+        "1%": -3.432213350242838,
+        "5%": -2.8623633225589806,
+        "10%": -2.567208268744065
+      },
+      "is_stationary": false
+    },
+    "Price_Equipo1": {
+      "statistic": -2.39028235569293,
+      "p_value": 0.14449794751086525,
+      "n_lags": 26,
+      "critical_values": {
+        "1%": -3.4322181411264308,
+        "5%": -2.8623654387500004,
+        "10%": -2.5672093953423065
+      },
+      "is_stationary": false
+    },
+    "Price_Equipo2": {
+      "statistic": -1.9064420032772682,
+      "p_value": 0.329036684289739,
+      "n_lags": 6,
+      "critical_values": {
+        "1%": -3.432207527984423,
+        "5%": -2.862360750792696,
+        "10%": -2.5672068996116435
+      },
+      "is_stationary": false
+    }
+  },
+  "vif": {
+    "Price_X": 1.3414504409321382,
+    "Price_Y": 3.611984376115479,
+    "Price_Z": 3.54012062457023
+  },
+  "equipo1": {
+    "coef": {
+      "Price_X": 0.19871150477698502,
+      "Price_Y": 0.800321749474385,
+      "Price_Z": 9.915154711821143e-07
+    },
+    "pvalues": {
+      "Price_X": 2.3345215112118327e-187,
+      "Price_Y": 0.0,
+      "Price_Z": 0.9988726602649829
+    },
+    "intercept": -0.08312890358592562,
+    "r2": 0.9947162938328815,
+    "r2_adj": 0.9947117983369934,
+    "significant_regressors": [
+      "Price_X",
+      "Price_Y"
+    ],
+    "mape_reconstruction": 1.516306911759477,
+    "diagnostics": {
+      "durbin_watson": 1.9638994955015228,
+      "breusch_godfrey_pvalue": 0.8352961184895,
+      "breusch_pagan_pvalue": 2.5048518213982332e-143,
+      "jarque_bera_pvalue": 4.488734174347379e-22,
+      "autocorrelation": false,
+      "heteroscedasticity": true,
+      "normal_residuals": false,
+      "hac_maxlags": 8,
+      "hac_pvalues": {
+        "Price_X": 1.4401438948920149e-183,
+        "Price_Y": 0.0,
+        "Price_Z": 0.999032658587404
+      },
+      "significant_regressors_hac": [
+        "Price_X",
+        "Price_Y"
+      ]
+    },
+    "short_run": {
+      "coef": {
+        "Price_X": 0.2764749929718017,
+        "Price_Y": 0.7938958252408922,
+        "Price_Z": -0.012693014922253307
+      },
+      "pvalues": {
+        "Price_X": 0.05347126002663392,
+        "Price_Y": 3.252668984085305e-147,
+        "Price_Z": 0.11543354939046929
+      },
+      "r2": 0.15042209729506206,
+      "significant_regressors": [
+        "Price_Y"
+      ]
+    }
+  },
+  "equipo2": {
+    "coef": {
+      "Price_X": 0.333284209758815,
+      "Price_Y": 0.3362481959904374,
+      "Price_Z": 0.33175640616373425
+    },
+    "pvalues": {
+      "Price_X": 8.024939057077985e-151,
+      "Price_Y": 0.0,
+      "Price_Z": 0.0
+    },
+    "intercept": 1.2277759156011832,
+    "r2": 0.9915183124845808,
+    "r2_adj": 0.9915110960743294,
+    "significant_regressors": [
+      "Price_X",
+      "Price_Y",
+      "Price_Z"
+    ],
+    "mape_reconstruction": 1.4942938191597734,
+    "diagnostics": {
+      "durbin_watson": 2.0401922971574593,
+      "breusch_godfrey_pvalue": 0.06033429024980727,
+      "breusch_pagan_pvalue": 2.5219340703683865e-108,
+      "jarque_bera_pvalue": 3.4971124169674743e-29,
+      "autocorrelation": false,
+      "heteroscedasticity": true,
+      "normal_residuals": false,
+      "hac_maxlags": 8,
+      "hac_pvalues": {
+        "Price_X": 9.105894786654972e-198,
+        "Price_Y": 0.0,
+        "Price_Z": 0.0
+      },
+      "significant_regressors_hac": [
+        "Price_X",
+        "Price_Y",
+        "Price_Z"
+      ]
+    },
+    "short_run": {
+      "coef": {
+        "Price_X": -0.02965126966424486,
+        "Price_Y": 0.3036120183966022,
+        "Price_Z": 0.3365673055041345
+      },
+      "pvalues": {
+        "Price_X": 0.9188488624397056,
+        "Price_Y": 2.687411582011296e-06,
+        "Price_Z": 1.3141381674411978e-92
+      },
+      "r2": 0.19113177872102627,
+      "significant_regressors": [
+        "Price_Y",
+        "Price_Z"
+      ]
+    }
+  },
+  "cointegration_equipo1": {
+    "residuals_adf_statistic": -58.328668563594306,
+    "residuals_adf_pvalue": 0.0,
+    "cointegrated": true,
+    "interpretation": "Cointegraci\u00f3n confirmada: relaci\u00f3n de largo plazo estable, no espuria."
+  },
+  "cointegration_equipo2": {
+    "residuals_adf_statistic": -36.9672359303966,
+    "residuals_adf_pvalue": 0.0,
+    "cointegrated": true,
+    "interpretation": "Cointegraci\u00f3n confirmada: relaci\u00f3n de largo plazo estable, no espuria."
+  }
+}

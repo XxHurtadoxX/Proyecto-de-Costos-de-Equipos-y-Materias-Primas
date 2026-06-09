@@ -1,0 +1,80 @@
+{
+  "Price_X": {
+    "n_meses": 7,
+    "MAPE_oos": 4.69,
+    "Cobertura90_oos": 1.0,
+    "detalle": [
+      {
+        "mes": "2023-09-01",
+        "real": 92.59,
+        "pron": 86.11,
+        "lower": 75.39,
+        "upper": 98.35,
+        "ape": 7.0,
+        "dentro_ic": true
+      },
+      {
+        "mes": "2023-10-01",
+        "real": 88.7,
+        "pron": 85.82,
+        "lower": 69.04,
+        "upper": 106.69,
+        "ape": 3.25,
+        "dentro_ic": true
+      },
+      {
+        "mes": "2023-11-01",
+        "real": 82.03,
+        "pron": 85.14,
+        "lower": 63.85,
+        "upper": 113.53,
+        "ape": 3.8,
+        "dentro_ic": true
+      },
+      {
+        "mes": "2023-12-01",
+        "real": 77.32,
+        "pron": 84.34,
+        "lower": 59.59,
+        "upper": 119.37,
+        "ape": 9.08,
+        "dentro_ic": true
+      },
+      {
+        "mes": "2024-01-01",
+        "real": 79.15,
+        "pron": 83.53,
+        "lower": 56.07,
+        "upper": 124.43,
+        "ape": 5.53,
+        "dentro_ic": true
+      },
+      {
+        "mes": "2024-02-01",
+        "real": 81.72,
+        "pron": 82.75,
+        "lower": 53.14,
+        "upper": 128.88,
+        "ape": 1.27,
+        "dentro_ic": true
+      },
+      {
+        "mes": "2024-03-01",
+        "real": 84.49,
+        "pron": 82.04,
+        "lower": 50.66,
+        "upper": 132.86,
+        "ape": 2.9,
+        "dentro_ic": true
+      }
+    ]
+  },
+  "Price_Y": {
+    "n_meses": 0,
+    "nota": "sin datos posteriores suficientes"
+  },
+  "Price_Z": {
+    "n_meses": 0,
+    "nota": "sin datos posteriores suficientes"
+  }
+}
